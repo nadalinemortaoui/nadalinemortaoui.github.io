@@ -6,7 +6,7 @@
 
 ## About
 
-This site serves as my digital CV and portfolio. It covers my work experience, education, technical skills, and contact information — and will grow alongside my career and studies in **Business Analytics & AI** at Campus 02, Graz.
+This site serves as my digital CV and portfolio. It covers my work experience, education, technical skills, and contact information and will grow alongside my career and studies in **Business Analytics & AI** at Campus 02, Graz.
 
 ---
 
