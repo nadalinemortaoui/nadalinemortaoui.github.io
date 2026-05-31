@@ -1,4 +1,4 @@
-# Nadaline Mortaoui — Personal Portfolio
+# Personal Portfolio
 
 > My personal portfolio website, built from scratch with HTML, CSS, and JavaScript. Live at [nadaline-mortaoui.github.io](https://nadaline-mortaoui.github.io)
 
